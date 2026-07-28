@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wayfront": {
+      "type": "http",
+      "url": "https://TRUSTEEFRIEND.wayfront.com/mcp"
+    }
+  }
+}
