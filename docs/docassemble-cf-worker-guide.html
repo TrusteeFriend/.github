@@ -2,25 +2,25 @@
 <style>
   /* ---------- Tokens ---------- */
   :root {
-    --paper:      #F6F4EF;
+    --paper:      #FFFFFF;
     --surface:    #FFFFFF;
-    --surface-2:  #FBF9F4;
-    --ink:        #1C2733;
-    --ink-soft:   #505b66;
-    --ink-faint:  #7c8791;
-    --line:       #E4DFD4;
-    --line-soft:  #EFEBE1;
-    --brass:      #9C7B3C;
-    --brass-deep: #755826;
-    --brass-wash: #F3ECDC;
-    --secure:     #2C6E5D;
-    --secure-wash:#E4EFEB;
+    --surface-2:  #F3F7F6;
+    --ink:        #1D3133;
+    --ink-soft:   #4c6163;
+    --ink-faint:  #7d9092;
+    --line:       #DCE6E5;
+    --line-soft:  #EAF1F0;
+    --brass:      #2C4E50;
+    --brass-deep: #1F393B;
+    --brass-wash: #E6EEED;
+    --secure:     #2F7D63;
+    --secure-wash:#E3F0EA;
     --alert:      #B4552F;
     --alert-wash: #F6E7DF;
-    --code-bg:    #21303f;
-    --code-ink:   #e7edf3;
-    --shadow:     0 1px 2px rgba(28,39,51,.04), 0 8px 24px rgba(28,39,51,.06);
-    --shadow-lg:  0 2px 4px rgba(28,39,51,.05), 0 20px 50px rgba(28,39,51,.12);
+    --code-bg:    #14292B;
+    --code-ink:   #E7EDEC;
+    --shadow:     0 1px 2px rgba(20,41,43,.04), 0 8px 24px rgba(20,41,43,.07);
+    --shadow-lg:  0 2px 4px rgba(20,41,43,.05), 0 20px 50px rgba(20,41,43,.13);
 
     --serif: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
     --sans: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
@@ -30,42 +30,42 @@
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --paper:      #12161B;
-      --surface:    #1A1F26;
-      --surface-2:  #1F262E;
-      --ink:        #ECE7DC;
-      --ink-soft:   #AEB6BE;
-      --ink-faint:  #7E8891;
-      --line:       #2B333C;
-      --line-soft:  #242B33;
-      --brass:      #CBA355;
-      --brass-deep: #E2C079;
-      --brass-wash: #2A2519;
+      --paper:      #0F1C1D;
+      --surface:    #16292A;
+      --surface-2:  #1B3132;
+      --ink:        #E8EFEE;
+      --ink-soft:   #AEC0BF;
+      --ink-faint:  #7E9291;
+      --line:       #274040;
+      --line-soft:  #203434;
+      --brass:      #6FB3AB;
+      --brass-deep: #8FC9C1;
+      --brass-wash: #172C2C;
       --secure:     #5FB89F;
-      --secure-wash:#18241F;
+      --secure-wash:#163027;
       --alert:      #E08A5E;
       --alert-wash: #2A1E17;
-      --code-bg:    #0E141B;
-      --code-ink:   #d7e0e8;
+      --code-bg:    #0A1717;
+      --code-ink:   #d7e4e2;
       --shadow:     0 1px 2px rgba(0,0,0,.3), 0 10px 28px rgba(0,0,0,.35);
       --shadow-lg:  0 2px 4px rgba(0,0,0,.35), 0 24px 60px rgba(0,0,0,.5);
     }
   }
   :root[data-theme="light"] {
-    --paper:#F6F4EF; --surface:#FFFFFF; --surface-2:#FBF9F4; --ink:#1C2733;
-    --ink-soft:#505b66; --ink-faint:#7c8791; --line:#E4DFD4; --line-soft:#EFEBE1;
-    --brass:#9C7B3C; --brass-deep:#755826; --brass-wash:#F3ECDC;
-    --secure:#2C6E5D; --secure-wash:#E4EFEB; --alert:#B4552F; --alert-wash:#F6E7DF;
-    --code-bg:#21303f; --code-ink:#e7edf3;
-    --shadow:0 1px 2px rgba(28,39,51,.04),0 8px 24px rgba(28,39,51,.06);
-    --shadow-lg:0 2px 4px rgba(28,39,51,.05),0 20px 50px rgba(28,39,51,.12);
+    --paper:#FFFFFF; --surface:#FFFFFF; --surface-2:#F3F7F6; --ink:#1D3133;
+    --ink-soft:#4c6163; --ink-faint:#7d9092; --line:#DCE6E5; --line-soft:#EAF1F0;
+    --brass:#2C4E50; --brass-deep:#1F393B; --brass-wash:#E6EEED;
+    --secure:#2F7D63; --secure-wash:#E3F0EA; --alert:#B4552F; --alert-wash:#F6E7DF;
+    --code-bg:#14292B; --code-ink:#E7EDEC;
+    --shadow:0 1px 2px rgba(20,41,43,.04),0 8px 24px rgba(20,41,43,.07);
+    --shadow-lg:0 2px 4px rgba(20,41,43,.05),0 20px 50px rgba(20,41,43,.13);
   }
   :root[data-theme="dark"] {
-    --paper:#12161B; --surface:#1A1F26; --surface-2:#1F262E; --ink:#ECE7DC;
-    --ink-soft:#AEB6BE; --ink-faint:#7E8891; --line:#2B333C; --line-soft:#242B33;
-    --brass:#CBA355; --brass-deep:#E2C079; --brass-wash:#2A2519;
-    --secure:#5FB89F; --secure-wash:#18241F; --alert:#E08A5E; --alert-wash:#2A1E17;
-    --code-bg:#0E141B; --code-ink:#d7e0e8;
+    --paper:#0F1C1D; --surface:#16292A; --surface-2:#1B3132; --ink:#E8EFEE;
+    --ink-soft:#AEC0BF; --ink-faint:#7E9291; --line:#274040; --line-soft:#203434;
+    --brass:#6FB3AB; --brass-deep:#8FC9C1; --brass-wash:#172C2C;
+    --secure:#5FB89F; --secure-wash:#163027; --alert:#E08A5E; --alert-wash:#2A1E17;
+    --code-bg:#0A1717; --code-ink:#d7e4e2;
     --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 28px rgba(0,0,0,.35);
     --shadow-lg:0 2px 4px rgba(0,0,0,.35),0 24px 60px rgba(0,0,0,.5);
   }
@@ -190,13 +190,13 @@
 
   /* ---------- Diagram card ---------- */
   .diagram {
-    background: #FBF9F4; border: 1px solid #E4DFD4; border-radius: 14px;
+    background: #FFFFFF; border: 1px solid #DCE6E5; border-radius: 14px;
     padding: 26px 20px; box-shadow: var(--shadow); overflow-x: auto;
-    color: #1C2733;
+    color: #1D3133;
   }
   .diagram .cap {
     font-family: var(--mono); font-size: 12px; letter-spacing: .08em;
-    text-transform: uppercase; color: #9C7B3C; margin: 0 0 14px; text-align: center;
+    text-transform: uppercase; color: #2C4E50; margin: 0 0 14px; text-align: center;
   }
   .mermaid { display: flex; justify-content: center; min-width: 520px; }
 
@@ -207,8 +207,8 @@
     font-family: var(--mono); font-size: 13.5px; line-height: 1.7;
     box-shadow: var(--shadow); border: 1px solid rgba(255,255,255,.06);
   }
-  pre.code .c { color: #8fb0c9; }
-  pre.code .p { color: #d9a441; }
+  pre.code .c { color: #7fa9a3; }
+  pre.code .p { color: #7ec8bd; }
 
   /* ---------- App mockups ---------- */
   .browser {
@@ -263,8 +263,8 @@
   .xform { display: grid; grid-template-columns: 1fr 44px 1fr; align-items: center; gap: 8px; }
   @media (max-width: 720px){ .xform { grid-template-columns: 1fr; } .xform .mid { transform: rotate(90deg); margin: 4px auto; } }
   .xbox { background: var(--code-bg); color: var(--code-ink); border-radius: 11px; padding: 16px; font-family: var(--mono); font-size: 12.5px; line-height: 1.75; overflow-x:auto; }
-  .xbox .h { color: #8fb0c9; display:block; margin-bottom: 8px; font-size: 11px; letter-spacing:.08em; text-transform: uppercase; }
-  .xbox .k { color: #d9a441; }
+  .xbox .h { color: #7fa9a3; display:block; margin-bottom: 8px; font-size: 11px; letter-spacing:.08em; text-transform: uppercase; }
+  .xbox .k { color: #7ec8bd; }
   .xbox .s { color: #9fd0b4; }
   .xform .mid { text-align: center; color: var(--brass); font-size: 24px; }
 
@@ -346,7 +346,7 @@
     <div class="diagram" role="img" aria-label="Architecture diagram showing the Worker coordinating the intake client, the document engine container, and its storage bindings">
       <p class="cap">System map</p>
       <pre class="mermaid">
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'system-ui, sans-serif','fontSize':'14px','primaryColor':'#FFFFFF','primaryTextColor':'#1C2733','primaryBorderColor':'#9C7B3C','lineColor':'#9C7B3C','secondaryColor':'#F3ECDC','tertiaryColor':'#E4EFEB','clusterBkg':'#FBF9F4','clusterBorder':'#E4DFD4'}}}%%
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'system-ui, sans-serif','fontSize':'14px','primaryColor':'#FFFFFF','primaryTextColor':'#1D3133','primaryBorderColor':'#2C4E50','lineColor':'#2C4E50','secondaryColor':'#E6EEED','tertiaryColor':'#E3F0EA','clusterBkg':'#F3F7F6','clusterBorder':'#DCE6E5'}}}%%
 flowchart LR
     A["Intake form<br/><small>Wayfront</small>"] -->|"POST answers"| W
 
@@ -365,7 +365,7 @@ flowchart LR
     ENC --> KV[("KV<br/>download tokens")]
     ENC -->|"download link"| A
 
-    classDef store fill:#E4EFEB,stroke:#2C6E5D,color:#1C2733;
+    classDef store fill:#E3F0EA,stroke:#2F7D63,color:#1D3133;
     class R2,KV store;
       </pre>
     </div>
@@ -467,7 +467,7 @@ flowchart LR
     <div class="diagram" style="margin-top:34px" role="img" aria-label="Sequence diagram of a submission moving through validation, rendering, encryption and download">
       <p class="cap">The same journey, as a timeline</p>
       <pre class="mermaid">
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'system-ui, sans-serif','fontSize':'13px','primaryColor':'#FBF9F4','primaryTextColor':'#1C2733','primaryBorderColor':'#9C7B3C','lineColor':'#755826','actorBkg':'#F3ECDC','actorBorder':'#9C7B3C','actorTextColor':'#1C2733','signalColor':'#755826','signalTextColor':'#1C2733','noteBkgColor':'#E4EFEB','noteBorderColor':'#2C6E5D','labelBoxBkgColor':'#F3ECDC','labelBoxBorderColor':'#9C7B3C'}}}%%
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'system-ui, sans-serif','fontSize':'13px','primaryColor':'#F3F7F6','primaryTextColor':'#1D3133','primaryBorderColor':'#2C4E50','lineColor':'#1F393B','actorBkg':'#E6EEED','actorBorder':'#2C4E50','actorTextColor':'#1D3133','signalColor':'#1F393B','signalTextColor':'#1D3133','noteBkgColor':'#E3F0EA','noteBorderColor':'#2F7D63','labelBoxBkgColor':'#E6EEED','labelBoxBorderColor':'#2C4E50'}}}%%
 sequenceDiagram
     participant C as Client
     participant W as Worker
@@ -609,7 +609,7 @@ sequenceDiagram
     <div class="diagram" style="margin-top:28px" role="img" aria-label="Decision diagram: state plus single or joint plus presence of minor children selects a template id">
       <p class="cap">How the registry picks a template</p>
       <pre class="mermaid">
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'system-ui, sans-serif','fontSize':'13px','primaryColor':'#FFFFFF','primaryTextColor':'#1C2733','primaryBorderColor':'#9C7B3C','lineColor':'#755826','tertiaryColor':'#F3ECDC'}}}%%
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'system-ui, sans-serif','fontSize':'13px','primaryColor':'#FFFFFF','primaryTextColor':'#1D3133','primaryBorderColor':'#2C4E50','lineColor':'#1F393B','tertiaryColor':'#E6EEED'}}}%%
 flowchart TD
     S["Variables"] --> ST{"State<br/>supported?"}
     ST -->|no| X["400 · State not<br/>supported yet"]
@@ -620,7 +620,7 @@ flowchart TD
     NOG --> T["templateId<br/>(if active)"]
     PLAIN --> T
     classDef bad fill:#F6E7DF,stroke:#B4552F,color:#7a3016;
-    classDef ok fill:#E4EFEB,stroke:#2C6E5D,color:#1C2733;
+    classDef ok fill:#E3F0EA,stroke:#2F7D63,color:#1D3133;
     class X bad;
     class T ok;
       </pre>
